@@ -4,6 +4,8 @@
         <meta charset="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <title>{% block html_title %}MySite{% endblock html_title %}</title>
+	<link rel="stylesheet"
+          href="{{ get_url(path='tlayout.css', cachebust=true) }}" />
     </head>
     <body>
         <div id="wrapper">
@@ -13,7 +15,9 @@
             <aside id="layout-nav">
                 {% set root = get_section(path="_index.md") %}
                 {% for p in root.pages %}
+		<p>
                     <a href="{{ p.permalink }}">{{ p.title }}</a>
+		</p>
                 {% endfor %}
             </aside>
             <article id="layout-content">
