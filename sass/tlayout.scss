@@ -9,3 +9,29 @@
 #layout-header {
   grid-column: 1 / -1; // from the first column to the last column
 }
+
+/* === FONTS AND COLORS === */
+body {
+  background-color: #fff6f6; // slightly off-white background color
+  font-family: "Inter", serif; // default font for everything
+  font-size: 1.3rem; // 20.8px with a default browser setting of rem=16px
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Playfair Display", sans-serif; // all headings use Exo 2
+}
+
+/* === RESTYLE LINKS: dotted underline, change color on hover === */
+a {
+  color: #0033ff;
+  text-decoration: underline dotted;
+  text-decoration-thickness: from-font; // Firefox and Chrome differ without this
+}
+a:hover {
+  color: #33aaff;
+  text-decoration: underline;
+}
