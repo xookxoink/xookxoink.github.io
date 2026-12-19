@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>{% block html_title %}MySite{% endblock html_title %}</title>
+    </head>
+    <body>
+        <div id="wrapper">
+            <header id="layout-header">
+                <h1><a href="/">My Website</a></h1>
+            </header>
+            <aside id="layout-nav">
+                {% set root = get_section(path="_index.md") %}
+                {% for p in root.pages %}
+                    <a href="{{ p.permalink }}">{{ p.title }}</a>
+                {% endfor %}
+            </aside>
+            <article id="layout-content">
+                {% block content %}
+                {% endblock content %}
+            </article>
+        </div>
+    </body>
+</html>

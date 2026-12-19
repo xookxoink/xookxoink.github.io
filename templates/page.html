@@ -1,0 +1,7 @@
+{% extends "layout.html" %}
+{% block html_title %}
+    {{ page.title }} | MySite
+{% endblock html_title %}
+{% block content %}
+    {{ page.content|safe }}
+{% endblock content %}
