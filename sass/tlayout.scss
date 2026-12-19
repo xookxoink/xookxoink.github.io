@@ -35,3 +35,13 @@ a:hover {
   color: #33aaff;
   text-decoration: underline;
 }
+
+/* === MOBILE SUPPORT: For narrow width, 1 column, nav at bottom === */
+@media screen and (max-width: 55rem) {
+  #wrapper {
+    grid-template-columns: 1fr; // revert to a single column
+  }
+  #layout-nav {
+    order: 1; // this bumps the navigation down to the bottom
+  }
+}
