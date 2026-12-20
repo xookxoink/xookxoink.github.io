@@ -28,7 +28,7 @@ h6 {
 /* === RESTYLE LINKS: dotted underline, change color on hover === */
 a {
   color: #0033ff;
-  text-decoration: underline dotted;
+  text-decoration: underline;
   text-decoration-thickness: from-font; // Firefox and Chrome differ without this
 }
 a:hover {
